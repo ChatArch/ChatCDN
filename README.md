@@ -30,6 +30,10 @@ ChatArch CDN tooling package.
 | 校对当前包有哪些一等能力和边界 | [能力地图](docs/capability-map.md) |
 | 从 Python 代码调用包能力 | [接口树](docs/interface-tree.md) |
 
+## ChatEnv 类型别名
+
+使用 `chatenv status -t cdn` 或 `chatenv cat -t cdn` 选择配置。`cdn` 与原别名 `chatcdn` 共用既有 `Chatcdn` profile 目录，不创建第二套配置，也不改变可执行命令名。
+
 ## 快速开始
 
 ```bash

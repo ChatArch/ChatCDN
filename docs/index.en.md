@@ -1,5 +1,10 @@
 # ChatCDN Docs
 
+## ChatEnv type alias
+
+Use `chatenv status -t cdn` or `chatenv cat -t cdn` to select configuration. `cdn` and the existing `chatcdn` aliases share the original `Chatcdn` profile namespace. No second configuration store or executable command is created.
+
+
 ChatCDN is a ChatArch Python package. This documentation site should hold long-lived usage notes, a command map, a capability map, and Python interface entry points. After scaffolding, replace placeholders with behavior that is actually implemented, explored, or planned for this package.
 
 Site entry: <https://arch.gh.wzhecnu.cn/ChatCDN/en/>

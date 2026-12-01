@@ -30,6 +30,10 @@ Choose documentation by scenario:
 | Check first-class capabilities and current boundaries | `docs/capability-map.en.md` |
 | Call package behavior directly from Python | `docs/interface-tree.md` |
 
+## ChatEnv type alias
+
+Use `chatenv status -t cdn` or `chatenv cat -t cdn` to select configuration. `cdn` and the existing `chatcdn` aliases share the original `Chatcdn` profile namespace. No second configuration store or executable command is created.
+
 ## Quick Start
 
 ```bash

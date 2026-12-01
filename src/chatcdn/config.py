@@ -7,7 +7,7 @@ class ChatcdnConfig(BaseEnvConfig):
     "ChatCDN ChatEnv configuration."
 
     _title = "ChatCDN Configuration"
-    _aliases = ["chatcdn"]
+    _aliases = ["chatcdn", "cdn"]
     _storage_dir = "Chatcdn"
 
     @classmethod

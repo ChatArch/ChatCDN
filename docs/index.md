@@ -1,5 +1,10 @@
 # ChatCDN 文档
 
+## ChatEnv 类型别名
+
+使用 `chatenv status -t cdn` 或 `chatenv cat -t cdn` 选择配置。`cdn` 与原别名 `chatcdn` 共用既有 `Chatcdn` profile 目录，不创建第二套配置，也不改变可执行命令名。
+
+
 ChatCDN 是 ChatArch 系列 Python 包。这个文档站提供长期维护的使用说明、CLI 树、能力地图和 Python 接口入口。生成模板后，请把占位说明替换为当前包已经实现、探索过或计划中的真实内容。
 
 站点入口：<https://arch.gh.wzhecnu.cn/ChatCDN/>
