@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.4 - 2026-12-01
+
+- 新增 ChatEnv 类型别名 `cdn`，与 `chatcdn` 共用原 `Chatcdn` profile 目录；不新增可执行命令。
+- 验证真实 ChatEnv status/cat/test/new 调度以及既有配置字节不变。
+
 ## 0.1.3 - 2026-08-21
 
 ### Changed
